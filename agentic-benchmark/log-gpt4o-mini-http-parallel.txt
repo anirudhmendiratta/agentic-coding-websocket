@@ -1,0 +1,91 @@
+Agentic Coding Benchmark
+  Model: gpt-4o-mini
+  Runs: 1
+  Max turns per task: 15
+  Cells: [4]
+  Tasks: ['fix_failing_test', 'add_search_feature', 'refactor_api_layer']
+
+
+--- Cell 4: HTTP Parallel (all tasks concurrently) ---
+  Task: fix_failing_test | Approach: HTTP-Parallel
+  Turns: 7 | Tool calls: 7
+  Total time: 31364ms
+  First turn TTFT: 1401ms
+  Avg TTFT: 946ms
+  Bytes sent: 68,611
+  Bytes received: 312,214
+  Bytes total: 380,825
+
+    Turn 0: TTFT=1401ms, time=1473ms, sent=2,167B, recv=11,813B, tools=2, tokens=2
+    Turn 1: TTFT=721ms, time=995ms, sent=6,605B, recv=12,614B, tools=1, tokens=11
+    Turn 2: TTFT=691ms, time=7239ms, sent=8,821B, recv=102,397B, tools=1, tokens=384
+    Turn 3: TTFT=880ms, time=1358ms, sent=10,510B, recv=13,126B, tools=1, tokens=13
+    Turn 4: TTFT=1429ms, time=1842ms, sent=11,282B, recv=12,626B, tools=1, tokens=11
+    Turn 5: TTFT=686ms, time=926ms, sent=13,506B, recv=12,385B, tools=1, tokens=10
+    Turn 6: TTFT=818ms, time=17531ms, sent=15,720B, recv=147,253B, tools=0, tokens=549
+
+  Task: add_search_feature | Approach: HTTP-Parallel
+  Turns: 7 | Tool calls: 7
+  Total time: 32532ms
+  First turn TTFT: 975ms
+  Avg TTFT: 1177ms
+  Bytes sent: 62,149
+  Bytes received: 346,167
+  Bytes total: 408,316
+
+    Turn 0: TTFT=975ms, time=1272ms, sent=2,064B, recv=12,341B, tools=1, tokens=10
+    Turn 1: TTFT=2272ms, time=2424ms, sent=2,823B, recv=11,838B, tools=2, tokens=2
+    Turn 2: TTFT=657ms, time=12645ms, sent=7,275B, recv=164,274B, tools=1, tokens=640
+    Turn 3: TTFT=839ms, time=1407ms, sent=9,958B, recv=13,533B, tools=1, tokens=15
+    Turn 4: TTFT=2076ms, time=9061ms, sent=12,189B, recv=73,018B, tools=1, tokens=261
+    Turn 5: TTFT=824ms, time=1181ms, sent=13,527B, recv=14,030B, tools=1, tokens=17
+    Turn 6: TTFT=593ms, time=4543ms, sent=14,313B, recv=57,133B, tools=0, tokens=186
+
+  Task: refactor_api_layer | Approach: HTTP-Parallel
+  Turns: 14 | Tool calls: 16
+  Total time: 57237ms
+  First turn TTFT: 914ms
+  Avg TTFT: 2018ms
+  Bytes sent: 137,608
+  Bytes received: 525,882
+  Bytes total: 663,490
+
+    Turn 0: TTFT=914ms, time=1273ms, sent=2,054B, recv=12,326B, tools=1, tokens=10
+    Turn 1: TTFT=800ms, time=1035ms, sent=2,813B, recv=12,567B, tools=1, tokens=11
+    Turn 2: TTFT=774ms, time=1232ms, sent=3,576B, recv=12,567B, tools=1, tokens=11
+    Turn 3: TTFT=743ms, time=1029ms, sent=4,339B, recv=12,808B, tools=1, tokens=12
+    Turn 4: TTFT=998ms, time=1305ms, sent=5,106B, recv=12,808B, tools=1, tokens=12
+    Turn 5: TTFT=743ms, time=1021ms, sent=5,873B, recv=12,810B, tools=1, tokens=12
+    Turn 6: TTFT=1217ms, time=1529ms, sent=6,640B, recv=13,560B, tools=1, tokens=15
+    Turn 7: TTFT=1107ms, time=1651ms, sent=7,291B, recv=13,530B, tools=1, tokens=15
+    Turn 8: TTFT=998ms, time=1330ms, sent=9,526B, recv=13,042B, tools=1, tokens=13
+    Turn 9: TTFT=15169ms, time=15295ms, sent=11,741B, recv=24,669B, tools=4, tokens=4
+    Turn 10: TTFT=712ms, time=1143ms, sent=16,432B, recv=13,042B, tools=1, tokens=13
+    Turn 11: TTFT=948ms, time=14234ms, sent=18,647B, recv=171,931B, tools=1, tokens=672
+    Turn 12: TTFT=1801ms, time=2318ms, sent=21,433B, recv=11,376B, tools=1, tokens=6
+    Turn 13: TTFT=1329ms, time=12844ms, sent=22,137B, recv=188,846B, tools=0, tokens=718
+
+  Parallel wall-clock time: 57253ms
+
+====================================================================================================
+SUMMARY COMPARISON
+====================================================================================================
+
+Task                      Approach              Turns  Tools  TTFT(1st)  TTFT(avg)   Total ms       Sent       Recv    Total B
+-------------------------------------------------------------------------------------------------------------------------------
+fix_failing_test          HTTP-Parallel             7      7      1401ms       946ms     31364ms     68,611    312,214    380,825
+
+add_search_feature        HTTP-Parallel             7      7       975ms      1177ms     32532ms     62,149    346,167    408,316
+
+refactor_api_layer        HTTP-Parallel            14     16       914ms      2018ms     57237ms    137,608    525,882    663,490
+
+
+====================================================================================================
+AGGREGATE (across all tasks)
+====================================================================================================
+
+Approach              Total Turns  Total Tools   Avg TTFT   Total Time   Total Sent   Total Recv  Total Bytes
+----------------------------------------------------------------------------------------------------------------
+HTTP-Parallel                  28           30      1380ms      121132ms      268,368    1,184,263    1,452,631
+
+Results saved to: agentic-benchmark/results-gpt4o-mini-http-parallel.json

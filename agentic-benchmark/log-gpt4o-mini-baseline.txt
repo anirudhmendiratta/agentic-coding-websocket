@@ -1,0 +1,672 @@
+Agentic Coding Benchmark
+  Model: gpt-4o-mini
+  Runs: 3
+  Max turns per task: 15
+  Cells: [1, 2, 3]
+  Tasks: ['fix_failing_test', 'add_search_feature', 'refactor_api_layer']
+
+
+============================================================
+RUN 1/3
+============================================================
+
+--- Cell 1: HTTP Responses API (full context each turn) ---
+
+  Running task: fix_failing_test
+  Task: fix_failing_test | Approach: HTTP
+  Turns: 15 | Tool calls: 17
+  Total time: 53405ms
+  First turn TTFT: 1642ms
+  Avg TTFT: 877ms
+  Bytes sent: 256,594
+  Bytes received: 727,044
+  Bytes total: 983,638
+
+    Turn 0: TTFT=1642ms, time=1803ms, sent=2,167B, recv=11,813B, tools=2, tokens=2
+    Turn 1: TTFT=815ms, time=1195ms, sent=6,605B, recv=12,614B, tools=1, tokens=11
+    Turn 2: TTFT=794ms, time=847ms, sent=8,821B, recv=11,433B, tools=1, tokens=6
+    Turn 3: TTFT=816ms, time=5461ms, sent=9,287B, recv=80,372B, tools=1, tokens=293
+    Turn 4: TTFT=937ms, time=1067ms, sent=10,616B, recv=11,424B, tools=1, tokens=6
+    Turn 5: TTFT=595ms, time=4251ms, sent=11,320B, recv=62,797B, tools=1, tokens=206
+    Turn 6: TTFT=631ms, time=7541ms, sent=14,430B, recv=114,776B, tools=1, tokens=423
+    Turn 7: TTFT=709ms, time=866ms, sent=16,476B, recv=11,424B, tools=1, tokens=6
+    Turn 8: TTFT=890ms, time=4985ms, sent=17,180B, recv=55,264B, tools=2, tokens=169
+    Turn 9: TTFT=591ms, time=7532ms, sent=22,460B, recv=118,115B, tools=1, tokens=437
+    Turn 10: TTFT=749ms, time=915ms, sent=24,528B, recv=11,424B, tools=1, tokens=6
+    Turn 11: TTFT=1900ms, time=10650ms, sent=25,232B, recv=134,723B, tools=1, tokens=504
+    Turn 12: TTFT=648ms, time=818ms, sent=27,602B, recv=11,424B, tools=1, tokens=6
+    Turn 13: TTFT=562ms, time=4354ms, sent=28,306B, recv=66,824B, tools=1, tokens=221
+    Turn 14: TTFT=872ms, time=1116ms, sent=31,564B, recv=12,617B, tools=1, tokens=11
+
+
+  Running task: add_search_feature
+  Task: add_search_feature | Approach: HTTP
+  Turns: 4 | Tool calls: 4
+  Total time: 19232ms
+  First turn TTFT: 967ms
+  Avg TTFT: 852ms
+  Bytes sent: 27,754
+  Bytes received: 261,382
+  Bytes total: 289,136
+
+    Turn 0: TTFT=967ms, time=997ms, sent=2,064B, recv=11,722B, tools=2, tokens=2
+    Turn 1: TTFT=703ms, time=12397ms, sent=6,486B, recv=168,198B, tools=1, tokens=656
+    Turn 2: TTFT=1016ms, time=1277ms, sent=9,250B, recv=11,388B, tools=1, tokens=6
+    Turn 3: TTFT=722ms, time=4561ms, sent=9,954B, recv=70,074B, tools=0, tokens=239
+
+
+  Running task: refactor_api_layer
+  Task: refactor_api_layer | Approach: HTTP
+  Turns: 10 | Tool calls: 10
+  Total time: 35364ms
+  First turn TTFT: 726ms
+  Avg TTFT: 1040ms
+  Bytes sent: 69,230
+  Bytes received: 325,781
+  Bytes total: 395,011
+
+    Turn 0: TTFT=726ms, time=974ms, sent=2,054B, recv=11,853B, tools=1, tokens=8
+    Turn 1: TTFT=653ms, time=834ms, sent=2,808B, recv=12,094B, tools=1, tokens=9
+    Turn 2: TTFT=727ms, time=930ms, sent=3,566B, recv=12,100B, tools=1, tokens=9
+    Turn 3: TTFT=857ms, time=1058ms, sent=4,326B, recv=12,335B, tools=1, tokens=10
+    Turn 4: TTFT=896ms, time=1344ms, sent=5,088B, recv=12,094B, tools=1, tokens=9
+    Turn 5: TTFT=2389ms, time=3076ms, sent=5,846B, recv=13,054B, tools=1, tokens=13
+    Turn 6: TTFT=772ms, time=1155ms, sent=8,076B, recv=14,515B, tools=1, tokens=19
+    Turn 7: TTFT=1563ms, time=1758ms, sent=8,794B, recv=11,810B, tools=2, tokens=2
+    Turn 8: TTFT=1025ms, time=1252ms, sent=13,231B, recv=12,569B, tools=1, tokens=11
+    Turn 9: TTFT=794ms, time=22982ms, sent=15,441B, recv=213,357B, tools=0, tokens=810
+
+
+--- Cell 2: WebSocket Responses API (incremental input) ---
+
+  Running task: fix_failing_test
+  Task: fix_failing_test | Approach: WebSocket
+  Turns: 15 | Tool calls: 17
+  Total time: 123767ms
+  First turn TTFT: 1330ms
+  Avg TTFT: 2250ms
+  Bytes sent: 36,838
+  Bytes received: 856,546
+  Bytes total: 893,384
+
+    Turn 0: TTFT=1330ms, time=1330ms, sent=2,210B, recv=10,507B, tools=2, tokens=2
+    Turn 1: TTFT=437ms, time=15812ms, sent=5,616B, recv=101,477B, tools=2, tokens=372
+    Turn 2: TTFT=395ms, time=5896ms, sent=2,286B, recv=50,452B, tools=1, tokens=173
+    Turn 3: TTFT=366ms, time=11792ms, sent=3,617B, recv=127,014B, tools=1, tokens=524
+    Turn 4: TTFT=1967ms, time=2153ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 5: TTFT=392ms, time=18891ms, sent=2,151B, recv=155,992B, tools=1, tokens=676
+    Turn 6: TTFT=4132ms, time=4194ms, sent=1,749B, recv=11,154B, tools=1, tokens=13
+    Turn 7: TTFT=3478ms, time=12323ms, sent=2,151B, recv=87,777B, tools=1, tokens=346
+    Turn 8: TTFT=3589ms, time=3720ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 9: TTFT=4126ms, time=13792ms, sent=2,151B, recv=106,414B, tools=1, tokens=436
+    Turn 10: TTFT=986ms, time=1197ms, sent=1,748B, recv=11,151B, tools=1, tokens=13
+    Turn 11: TTFT=444ms, time=8745ms, sent=2,151B, recv=56,698B, tools=1, tokens=198
+    Turn 12: TTFT=5114ms, time=6886ms, sent=3,613B, recv=20,526B, tools=1, tokens=58
+    Turn 13: TTFT=891ms, time=1025ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 14: TTFT=6111ms, time=15508ms, sent=2,151B, recv=83,922B, tools=1, tokens=329
+
+
+  Running task: add_search_feature
+  Task: add_search_feature | Approach: WebSocket
+  Turns: 5 | Tool calls: 5
+  Total time: 32506ms
+  First turn TTFT: 1705ms
+  Avg TTFT: 1087ms
+  Bytes sent: 13,335
+  Bytes received: 337,801
+  Bytes total: 351,136
+
+    Turn 0: TTFT=1705ms, time=1706ms, sent=2,107B, recv=10,416B, tools=2, tokens=2
+    Turn 1: TTFT=1263ms, time=13654ms, sent=5,614B, recv=142,229B, tools=1, tokens=640
+    Turn 2: TTFT=615ms, time=6687ms, sent=1,749B, recv=71,892B, tools=1, tokens=305
+    Turn 3: TTFT=1097ms, time=1161ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 4: TTFT=754ms, time=8869ms, sent=2,117B, recv=103,591B, tools=0, tokens=400
+
+
+  Running task: refactor_api_layer
+  Task: refactor_api_layer | Approach: WebSocket
+  Turns: 13 | Tool calls: 15
+  Total time: 54512ms
+  First turn TTFT: 548ms
+  Avg TTFT: 2190ms
+  Bytes sent: 34,503
+  Bytes received: 312,451
+  Bytes total: 346,954
+
+    Turn 0: TTFT=548ms, time=602ms, sent=2,097B, recv=10,527B, tools=1, tokens=8
+    Turn 1: TTFT=492ms, time=615ms, sent=2,159B, recv=10,295B, tools=1, tokens=9
+    Turn 2: TTFT=577ms, time=698ms, sent=2,159B, recv=10,295B, tools=1, tokens=9
+    Turn 3: TTFT=663ms, time=816ms, sent=2,159B, recv=10,504B, tools=1, tokens=10
+    Turn 4: TTFT=554ms, time=681ms, sent=2,159B, recv=10,504B, tools=1, tokens=10
+    Turn 5: TTFT=489ms, time=820ms, sent=2,159B, recv=11,127B, tools=1, tokens=13
+    Turn 6: TTFT=617ms, time=678ms, sent=3,617B, recv=10,515B, tools=1, tokens=10
+    Turn 7: TTFT=656ms, time=800ms, sent=2,159B, recv=10,512B, tools=1, tokens=10
+    Turn 8: TTFT=582ms, time=749ms, sent=2,159B, recv=10,500B, tools=1, tokens=10
+    Turn 9: TTFT=538ms, time=756ms, sent=3,604B, recv=12,412B, tools=1, tokens=19
+    Turn 10: TTFT=3370ms, time=3382ms, sent=2,073B, recv=10,066B, tools=2, tokens=2
+    Turn 11: TTFT=13764ms, time=13816ms, sent=5,606B, recv=21,112B, tools=3, tokens=3
+    Turn 12: TTFT=5627ms, time=29754ms, sent=2,393B, recv=174,082B, tools=0, tokens=698
+
+
+--- Cell 3: WebSocket Parallel (all tasks concurrently) ---
+  Task: fix_failing_test | Approach: WebSocket-Parallel
+  Turns: 15 | Tool calls: 16
+  Total time: 73832ms
+  First turn TTFT: 7632ms
+  Avg TTFT: 1660ms
+  Bytes sent: 37,995
+  Bytes received: 686,081
+  Bytes total: 724,076
+
+    Turn 0: TTFT=7632ms, time=7710ms, sent=2,210B, recv=10,507B, tools=2, tokens=2
+    Turn 1: TTFT=813ms, time=11438ms, sent=5,616B, recv=129,149B, tools=1, tokens=577
+    Turn 2: TTFT=726ms, time=806ms, sent=1,749B, recv=9,673B, tools=1, tokens=6
+    Turn 3: TTFT=501ms, time=638ms, sent=2,117B, recv=10,718B, tools=1, tokens=11
+    Turn 4: TTFT=601ms, time=706ms, sent=3,617B, recv=10,506B, tools=1, tokens=10
+    Turn 5: TTFT=569ms, time=3009ms, sent=3,612B, recv=37,385B, tools=1, tokens=138
+    Turn 6: TTFT=470ms, time=548ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 7: TTFT=385ms, time=14120ms, sent=2,117B, recv=148,958B, tools=1, tokens=629
+    Turn 8: TTFT=754ms, time=755ms, sent=1,749B, recv=9,673B, tools=1, tokens=6
+    Turn 9: TTFT=612ms, time=7108ms, sent=2,117B, recv=90,221B, tools=1, tokens=354
+    Turn 10: TTFT=625ms, time=701ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 11: TTFT=484ms, time=4553ms, sent=2,117B, recv=61,145B, tools=1, tokens=218
+    Turn 12: TTFT=3493ms, time=5184ms, sent=3,613B, recv=19,528B, tools=1, tokens=53
+    Turn 13: TTFT=6617ms, time=6719ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 14: TTFT=617ms, time=9252ms, sent=2,117B, recv=119,599B, tools=1, tokens=474
+
+  Task: add_search_feature | Approach: WebSocket-Parallel
+  Turns: 8 | Tool calls: 8
+  Total time: 35518ms
+  First turn TTFT: 1943ms
+  Avg TTFT: 974ms
+  Bytes sent: 20,816
+  Bytes received: 403,327
+  Bytes total: 424,143
+
+    Turn 0: TTFT=1943ms, time=1944ms, sent=2,107B, recv=10,416B, tools=2, tokens=2
+    Turn 1: TTFT=1023ms, time=11785ms, sent=5,614B, recv=160,278B, tools=1, tokens=726
+    Turn 2: TTFT=644ms, time=6483ms, sent=1,749B, recv=78,290B, tools=1, tokens=336
+    Turn 3: TTFT=553ms, time=615ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 4: TTFT=752ms, time=1044ms, sent=2,117B, recv=10,697B, tools=1, tokens=11
+    Turn 5: TTFT=657ms, time=5583ms, sent=3,616B, recv=65,619B, tools=1, tokens=274
+    Turn 6: TTFT=1526ms, time=1666ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 7: TTFT=694ms, time=5843ms, sent=2,117B, recv=58,681B, tools=0, tokens=210
+
+  Task: refactor_api_layer | Approach: WebSocket-Parallel
+  Turns: 1 | Tool calls: 0
+  Total time: 1774ms
+  First turn TTFT: 626ms
+  Avg TTFT: 626ms
+  Bytes sent: 2,097
+  Bytes received: 19,103
+  Bytes total: 21,200
+
+    Turn 0: TTFT=626ms, time=1194ms, sent=2,097B, recv=19,103B, tools=0, tokens=41
+
+  Parallel wall-clock time: 73832ms
+
+============================================================
+RUN 2/3
+============================================================
+
+--- Cell 1: HTTP Responses API (full context each turn) ---
+
+  Running task: fix_failing_test
+  Task: fix_failing_test | Approach: HTTP
+  Turns: 15 | Tool calls: 15
+  Total time: 89371ms
+  First turn TTFT: 1502ms
+  Avg TTFT: 1987ms
+  Bytes sent: 243,054
+  Bytes received: 645,179
+  Bytes total: 888,233
+
+    Turn 0: TTFT=1502ms, time=1547ms, sent=2,167B, recv=11,813B, tools=2, tokens=2
+    Turn 1: TTFT=1286ms, time=1443ms, sent=6,605B, recv=12,614B, tools=1, tokens=11
+    Turn 2: TTFT=763ms, time=5377ms, sent=8,821B, recv=77,276B, tools=1, tokens=280
+    Turn 3: TTFT=736ms, time=1047ms, sent=10,117B, recv=11,424B, tools=1, tokens=6
+    Turn 4: TTFT=589ms, time=3265ms, sent=10,821B, recv=44,834B, tools=1, tokens=134
+    Turn 5: TTFT=702ms, time=6079ms, sent=13,625B, recv=77,276B, tools=1, tokens=280
+    Turn 6: TTFT=1381ms, time=1584ms, sent=14,921B, recv=11,424B, tools=1, tokens=6
+    Turn 7: TTFT=1022ms, time=3383ms, sent=15,625B, recv=42,424B, tools=1, tokens=124
+    Turn 8: TTFT=732ms, time=1032ms, sent=16,853B, recv=12,629B, tools=1, tokens=11
+    Turn 9: TTFT=720ms, time=11510ms, sent=19,077B, recv=134,627B, tools=1, tokens=503
+    Turn 10: TTFT=2919ms, time=4557ms, sent=21,440B, recv=11,424B, tools=1, tokens=6
+    Turn 11: TTFT=5962ms, time=17422ms, sent=22,144B, recv=53,590B, tools=1, tokens=168
+    Turn 12: TTFT=4701ms, time=11507ms, sent=25,167B, recv=43,820B, tools=1, tokens=129
+    Turn 13: TTFT=3121ms, time=9287ms, sent=26,462B, recv=39,475B, tools=1, tokens=112
+    Turn 14: TTFT=3665ms, time=10330ms, sent=29,209B, recv=60,529B, tools=0, tokens=199
+
+
+  Running task: add_search_feature
+  Task: add_search_feature | Approach: HTTP
+  Turns: 4 | Tool calls: 4
+  Total time: 36816ms
+  First turn TTFT: 1416ms
+  Avg TTFT: 1145ms
+  Bytes sent: 27,588
+  Bytes received: 379,619
+  Bytes total: 407,207
+
+    Turn 0: TTFT=1416ms, time=1436ms, sent=2,064B, recv=11,744B, tools=2, tokens=2
+    Turn 1: TTFT=968ms, time=15360ms, sent=6,490B, recv=164,020B, tools=1, tokens=639
+    Turn 2: TTFT=1209ms, time=1346ms, sent=9,165B, recv=11,391B, tools=1, tokens=6
+    Turn 3: TTFT=987ms, time=18674ms, sent=9,869B, recv=192,464B, tools=0, tokens=730
+
+
+  Running task: refactor_api_layer
+  Task: refactor_api_layer | Approach: HTTP
+  Turns: 10 | Tool calls: 10
+  Total time: 39172ms
+  First turn TTFT: 735ms
+  Avg TTFT: 1259ms
+  Bytes sent: 62,717
+  Bytes received: 406,775
+  Bytes total: 469,492
+
+    Turn 0: TTFT=735ms, time=852ms, sent=2,054B, recv=11,853B, tools=1, tokens=8
+    Turn 1: TTFT=1109ms, time=1422ms, sent=2,808B, recv=12,094B, tools=1, tokens=9
+    Turn 2: TTFT=1327ms, time=1634ms, sent=3,566B, recv=12,335B, tools=1, tokens=10
+    Turn 3: TTFT=1843ms, time=2070ms, sent=4,328B, recv=12,335B, tools=1, tokens=10
+    Turn 4: TTFT=657ms, time=1018ms, sent=5,090B, recv=12,335B, tools=1, tokens=10
+    Turn 5: TTFT=1214ms, time=1413ms, sent=5,852B, recv=12,337B, tools=1, tokens=10
+    Turn 6: TTFT=657ms, time=907ms, sent=6,614B, recv=13,057B, tools=1, tokens=13
+    Turn 7: TTFT=838ms, time=1232ms, sent=8,844B, recv=14,515B, tools=1, tokens=19
+    Turn 8: TTFT=3089ms, time=3091ms, sent=9,562B, recv=11,813B, tools=2, tokens=2
+    Turn 9: TTFT=1124ms, time=25532ms, sent=13,999B, recv=294,101B, tools=0, tokens=1137
+
+
+--- Cell 2: WebSocket Responses API (incremental input) ---
+
+  Running task: fix_failing_test
+  Task: fix_failing_test | Approach: WebSocket
+  Turns: 4 | Tool calls: 4
+  Total time: 27346ms
+  First turn TTFT: 3425ms
+  Avg TTFT: 1324ms
+  Bytes sent: 11,726
+  Bytes received: 221,297
+  Bytes total: 233,023
+
+    Turn 0: TTFT=3425ms, time=3427ms, sent=2,210B, recv=10,507B, tools=2, tokens=2
+    Turn 1: TTFT=714ms, time=16413ms, sent=5,616B, recv=125,903B, tools=1, tokens=562
+    Turn 2: TTFT=687ms, time=827ms, sent=1,749B, recv=11,154B, tools=1, tokens=13
+    Turn 3: TTFT=472ms, time=6158ms, sent=2,151B, recv=73,733B, tools=0, tokens=273
+
+
+  Running task: add_search_feature
+  Task: add_search_feature | Approach: WebSocket
+  Turns: 5 | Tool calls: 6
+  Total time: 41900ms
+  First turn TTFT: 888ms
+  Avg TTFT: 5195ms
+  Bytes sent: 13,598
+  Bytes received: 236,226
+  Bytes total: 249,824
+
+    Turn 0: TTFT=888ms, time=978ms, sent=2,107B, recv=10,333B, tools=1, tokens=7
+    Turn 1: TTFT=866ms, time=935ms, sent=3,616B, recv=10,092B, tools=1, tokens=8
+    Turn 2: TTFT=607ms, time=680ms, sent=3,611B, recv=9,676B, tools=1, tokens=6
+    Turn 3: TTFT=21372ms, time=21377ms, sent=1,875B, recv=27,916B, tools=3, tokens=3
+    Turn 4: TTFT=2243ms, time=17477ms, sent=2,389B, recv=178,209B, tools=0, tokens=717
+
+
+  Running task: refactor_api_layer
+  Task: refactor_api_layer | Approach: WebSocket
+  Turns: 8 | Tool calls: 9
+  Total time: 23148ms
+  First turn TTFT: 601ms
+  Avg TTFT: 1011ms
+  Bytes sent: 22,479
+  Bytes received: 257,972
+  Bytes total: 280,451
+
+    Turn 0: TTFT=601ms, time=716ms, sent=2,097B, recv=10,527B, tools=1, tokens=8
+    Turn 1: TTFT=720ms, time=721ms, sent=2,159B, recv=10,295B, tools=1, tokens=9
+    Turn 2: TTFT=612ms, time=728ms, sent=2,159B, recv=10,504B, tools=1, tokens=10
+    Turn 3: TTFT=702ms, time=895ms, sent=2,159B, recv=10,510B, tools=1, tokens=10
+    Turn 4: TTFT=2163ms, time=2164ms, sent=2,159B, recv=10,147B, tools=2, tokens=2
+    Turn 5: TTFT=1935ms, time=2007ms, sent=4,023B, recv=10,063B, tools=2, tokens=2
+    Turn 6: TTFT=747ms, time=866ms, sent=5,606B, recv=9,673B, tools=1, tokens=6
+    Turn 7: TTFT=607ms, time=14519ms, sent=2,117B, recv=186,253B, tools=0, tokens=750
+
+
+--- Cell 3: WebSocket Parallel (all tasks concurrently) ---
+  Task: fix_failing_test | Approach: WebSocket-Parallel
+  Turns: 15 | Tool calls: 16
+  Total time: 67931ms
+  First turn TTFT: 2938ms
+  Avg TTFT: 1193ms
+  Bytes sent: 39,553
+  Bytes received: 632,467
+  Bytes total: 672,020
+
+    Turn 0: TTFT=2938ms, time=3014ms, sent=2,210B, recv=10,507B, tools=2, tokens=2
+    Turn 1: TTFT=1676ms, time=2034ms, sent=5,616B, recv=10,703B, tools=1, tokens=11
+    Turn 2: TTFT=4768ms, time=4911ms, sent=3,613B, recv=9,682B, tools=1, tokens=6
+    Turn 3: TTFT=681ms, time=7339ms, sent=1,876B, recv=79,390B, tools=1, tokens=341
+    Turn 4: TTFT=847ms, time=921ms, sent=1,749B, recv=9,673B, tools=1, tokens=6
+    Turn 5: TTFT=550ms, time=4902ms, sent=2,117B, recv=58,886B, tools=1, tokens=209
+    Turn 6: TTFT=454ms, time=8289ms, sent=3,613B, recv=72,879B, tools=1, tokens=279
+    Turn 7: TTFT=1323ms, time=1454ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 8: TTFT=1131ms, time=3751ms, sent=2,117B, recv=33,528B, tools=1, tokens=101
+    Turn 9: TTFT=512ms, time=6509ms, sent=3,617B, recv=57,377B, tools=1, tokens=203
+    Turn 10: TTFT=502ms, time=4378ms, sent=2,046B, recv=48,922B, tools=1, tokens=167
+    Turn 11: TTFT=465ms, time=6641ms, sent=3,617B, recv=82,142B, tools=1, tokens=327
+    Turn 12: TTFT=663ms, time=713ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 13: TTFT=567ms, time=11732ms, sent=2,117B, recv=129,759B, tools=1, tokens=549
+    Turn 14: TTFT=815ms, time=828ms, sent=1,749B, recv=9,673B, tools=1, tokens=6
+
+  Task: add_search_feature | Approach: WebSocket-Parallel
+  Turns: 5 | Tool calls: 4
+  Total time: 48430ms
+  First turn TTFT: 631ms
+  Avg TTFT: 565ms
+  Bytes sent: 13,200
+  Bytes received: 364,388
+  Bytes total: 377,588
+
+    Turn 0: TTFT=631ms, time=1009ms, sent=2,107B, recv=10,951B, tools=1, tokens=10
+    Turn 1: TTFT=529ms, time=676ms, sent=3,616B, recv=10,480B, tools=1, tokens=10
+    Turn 2: TTFT=675ms, time=11507ms, sent=3,611B, recv=150,157B, tools=1, tokens=678
+    Turn 3: TTFT=526ms, time=631ms, sent=1,749B, recv=9,673B, tools=1, tokens=6
+    Turn 4: TTFT=462ms, time=34150ms, sent=2,117B, recv=183,127B, tools=0, tokens=737
+
+  Task: refactor_api_layer | Approach: WebSocket-Parallel
+  Turns: 11 | Tool calls: 11
+  Total time: 43615ms
+  First turn TTFT: 1317ms
+  Avg TTFT: 2612ms
+  Bytes sent: 26,190
+  Bytes received: 267,193
+  Bytes total: 293,383
+
+    Turn 0: TTFT=1317ms, time=1395ms, sent=2,097B, recv=9,891B, tools=1, tokens=5
+    Turn 1: TTFT=638ms, time=865ms, sent=2,159B, recv=9,656B, tools=1, tokens=6
+    Turn 2: TTFT=580ms, time=715ms, sent=2,159B, recv=9,865B, tools=1, tokens=7
+    Turn 3: TTFT=596ms, time=716ms, sent=2,159B, recv=9,865B, tools=1, tokens=7
+    Turn 4: TTFT=548ms, time=710ms, sent=2,159B, recv=10,486B, tools=1, tokens=10
+    Turn 5: TTFT=501ms, time=560ms, sent=3,617B, recv=9,658B, tools=1, tokens=6
+    Turn 6: TTFT=735ms, time=860ms, sent=2,159B, recv=10,067B, tools=1, tokens=8
+    Turn 7: TTFT=600ms, time=935ms, sent=3,607B, recv=11,982B, tools=1, tokens=17
+    Turn 8: TTFT=17287ms, time=17342ms, sent=2,073B, recv=22,400B, tools=2, tokens=2
+    Turn 9: TTFT=1947ms, time=2072ms, sent=1,884B, recv=9,670B, tools=1, tokens=6
+    Turn 10: TTFT=3987ms, time=17044ms, sent=2,117B, recv=153,653B, tools=0, tokens=611
+
+  Parallel wall-clock time: 67931ms
+
+============================================================
+RUN 3/3
+============================================================
+
+--- Cell 1: HTTP Responses API (full context each turn) ---
+
+  Running task: fix_failing_test
+  Task: fix_failing_test | Approach: HTTP
+  Turns: 15 | Tool calls: 17
+  Total time: 66471ms
+  First turn TTFT: 1829ms
+  Avg TTFT: 1730ms
+  Bytes sent: 296,238
+  Bytes received: 696,928
+  Bytes total: 993,166
+
+    Turn 0: TTFT=1829ms, time=1887ms, sent=2,167B, recv=11,813B, tools=2, tokens=2
+    Turn 1: TTFT=692ms, time=950ms, sent=6,605B, recv=12,382B, tools=1, tokens=10
+    Turn 2: TTFT=10870ms, time=10933ms, sent=8,819B, recv=20,328B, tools=2, tokens=2
+    Turn 3: TTFT=919ms, time=1102ms, sent=12,042B, recv=12,629B, tools=1, tokens=11
+    Turn 4: TTFT=677ms, time=5491ms, sent=14,266B, recv=67,163B, tools=1, tokens=223
+    Turn 5: TTFT=865ms, time=1252ms, sent=17,480B, recv=12,385B, tools=1, tokens=10
+    Turn 6: TTFT=768ms, time=8010ms, sent=19,694B, recv=104,369B, tools=1, tokens=393
+    Turn 7: TTFT=772ms, time=1011ms, sent=21,352B, recv=13,129B, tools=1, tokens=13
+    Turn 8: TTFT=683ms, time=4390ms, sent=22,124B, recv=58,248B, tools=1, tokens=186
+    Turn 9: TTFT=1108ms, time=2900ms, sent=25,258B, recv=33,937B, tools=1, tokens=100
+    Turn 10: TTFT=1175ms, time=1400ms, sent=25,919B, recv=13,126B, tools=1, tokens=13
+    Turn 11: TTFT=799ms, time=5203ms, sent=26,691B, recv=61,121B, tools=1, tokens=197
+    Turn 12: TTFT=1227ms, time=8801ms, sent=29,903B, recv=104,635B, tools=1, tokens=394
+    Turn 13: TTFT=1335ms, time=1349ms, sent=31,573B, recv=13,129B, tools=1, tokens=13
+    Turn 14: TTFT=2223ms, time=11790ms, sent=32,345B, recv=158,534B, tools=1, tokens=603
+
+
+  Running task: add_search_feature
+  Task: add_search_feature | Approach: HTTP
+  Turns: 15 | Tool calls: 16
+  Total time: 89120ms
+  First turn TTFT: 944ms
+  Avg TTFT: 978ms
+  Bytes sent: 308,596
+  Bytes received: 1,012,254
+  Bytes total: 1,320,850
+
+    Turn 0: TTFT=944ms, time=1155ms, sent=2,064B, recv=11,868B, tools=1, tokens=8
+    Turn 1: TTFT=2083ms, time=2270ms, sent=2,818B, recv=11,792B, tools=2, tokens=2
+    Turn 2: TTFT=1041ms, time=1600ms, sent=7,260B, recv=12,813B, tools=1, tokens=12
+    Turn 3: TTFT=551ms, time=17075ms, sent=9,476B, recv=205,666B, tools=1, tokens=779
+    Turn 4: TTFT=1311ms, time=5032ms, sent=13,539B, recv=48,146B, tools=1, tokens=147
+    Turn 5: TTFT=682ms, time=5109ms, sent=16,428B, recv=48,031B, tools=1, tokens=147
+    Turn 6: TTFT=792ms, time=5502ms, sent=19,282B, recv=61,322B, tools=1, tokens=199
+    Turn 7: TTFT=926ms, time=4820ms, sent=22,448B, recv=50,887B, tools=1, tokens=157
+    Turn 8: TTFT=816ms, time=2867ms, sent=23,982B, recv=13,078B, tools=1, tokens=13
+    Turn 9: TTFT=692ms, time=15805ms, sent=26,209B, recv=193,578B, tools=1, tokens=741
+    Turn 10: TTFT=1393ms, time=2829ms, sent=29,507B, recv=11,391B, tools=1, tokens=6
+    Turn 11: TTFT=717ms, time=14940ms, sent=30,211B, recv=205,257B, tools=1, tokens=789
+    Turn 12: TTFT=931ms, time=984ms, sent=33,677B, recv=11,391B, tools=1, tokens=6
+    Turn 13: TTFT=851ms, time=3699ms, sent=34,381B, recv=49,961B, tools=1, tokens=154
+    Turn 14: TTFT=937ms, time=5432ms, sent=37,314B, recv=77,073B, tools=1, tokens=265
+
+
+  Running task: refactor_api_layer
+  Task: refactor_api_layer | Approach: HTTP
+  Turns: 11 | Tool calls: 15
+  Total time: 53344ms
+  First turn TTFT: 826ms
+  Avg TTFT: 3382ms
+  Bytes sent: 81,248
+  Bytes received: 312,766
+  Bytes total: 394,014
+
+    Turn 0: TTFT=826ms, time=1092ms, sent=2,054B, recv=11,853B, tools=1, tokens=8
+    Turn 1: TTFT=1183ms, time=1185ms, sent=2,808B, recv=12,094B, tools=1, tokens=9
+    Turn 2: TTFT=1121ms, time=1401ms, sent=3,566B, recv=12,335B, tools=1, tokens=10
+    Turn 3: TTFT=849ms, time=1164ms, sent=4,328B, recv=12,582B, tools=1, tokens=11
+    Turn 4: TTFT=708ms, time=1058ms, sent=5,096B, recv=12,576B, tools=1, tokens=11
+    Turn 5: TTFT=880ms, time=1149ms, sent=5,862B, recv=12,343B, tools=1, tokens=10
+    Turn 6: TTFT=957ms, time=1165ms, sent=6,626B, recv=12,099B, tools=1, tokens=9
+    Turn 7: TTFT=748ms, time=1098ms, sent=7,384B, recv=13,066B, tools=1, tokens=13
+    Turn 8: TTFT=1974ms, time=2045ms, sent=7,990B, recv=13,339B, tools=3, tokens=3
+    Turn 9: TTFT=23993ms, time=24123ms, sent=14,667B, recv=32,443B, tools=4, tokens=4
+    Turn 10: TTFT=3965ms, time=17863ms, sent=20,867B, recv=168,036B, tools=0, tokens=633
+
+
+--- Cell 2: WebSocket Responses API (incremental input) ---
+
+  Running task: fix_failing_test
+  Task: fix_failing_test | Approach: WebSocket
+  Turns: 15 | Tool calls: 17
+  Total time: 64301ms
+  First turn TTFT: 2028ms
+  Avg TTFT: 1039ms
+  Bytes sent: 43,751
+  Bytes received: 678,899
+  Bytes total: 722,650
+
+    Turn 0: TTFT=2028ms, time=2096ms, sent=2,210B, recv=10,507B, tools=2, tokens=2
+    Turn 1: TTFT=631ms, time=698ms, sent=5,616B, recv=9,688B, tools=1, tokens=6
+    Turn 2: TTFT=2079ms, time=2080ms, sent=2,159B, recv=10,011B, tools=2, tokens=2
+    Turn 3: TTFT=923ms, time=7919ms, sent=5,612B, recv=99,327B, tools=1, tokens=393
+    Turn 4: TTFT=589ms, time=734ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 5: TTFT=666ms, time=4563ms, sent=2,151B, recv=62,103B, tools=1, tokens=220
+    Turn 6: TTFT=505ms, time=6854ms, sent=3,612B, recv=105,271B, tools=1, tokens=419
+    Turn 7: TTFT=717ms, time=825ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 8: TTFT=885ms, time=3550ms, sent=2,151B, recv=42,179B, tools=1, tokens=138
+    Turn 9: TTFT=712ms, time=3985ms, sent=3,617B, recv=52,669B, tools=1, tokens=183
+    Turn 10: TTFT=448ms, time=3042ms, sent=1,998B, recv=42,629B, tools=1, tokens=140
+    Turn 11: TTFT=2115ms, time=14300ms, sent=3,617B, recv=111,300B, tools=1, tokens=448
+    Turn 12: TTFT=720ms, time=812ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 13: TTFT=613ms, time=3887ms, sent=2,151B, recv=43,756B, tools=1, tokens=144
+    Turn 14: TTFT=1962ms, time=8494ms, sent=3,613B, recv=55,997B, tools=1, tokens=201
+
+
+  Running task: add_search_feature
+  Task: add_search_feature | Approach: WebSocket
+  Turns: 4 | Tool calls: 6
+  Total time: 37556ms
+  First turn TTFT: 1547ms
+  Avg TTFT: 5006ms
+  Bytes sent: 12,269
+  Bytes received: 289,499
+  Bytes total: 301,768
+
+    Turn 0: TTFT=1547ms, time=1548ms, sent=2,107B, recv=10,416B, tools=2, tokens=2
+    Turn 1: TTFT=919ms, time=960ms, sent=5,614B, recv=10,082B, tools=1, tokens=8
+    Turn 2: TTFT=17065ms, time=17111ms, sent=2,159B, recv=25,740B, tools=3, tokens=3
+    Turn 3: TTFT=493ms, time=17535ms, sent=2,389B, recv=243,261B, tools=0, tokens=992
+
+
+  Running task: refactor_api_layer
+  Task: refactor_api_layer | Approach: WebSocket
+  Turns: 1 | Tool calls: 0
+  Total time: 4452ms
+  First turn TTFT: 510ms
+  Avg TTFT: 510ms
+  Bytes sent: 2,097
+  Bytes received: 49,553
+  Bytes total: 51,650
+
+    Turn 0: TTFT=510ms, time=3894ms, sent=2,097B, recv=49,553B, tools=0, tokens=170
+
+
+--- Cell 3: WebSocket Parallel (all tasks concurrently) ---
+  Task: fix_failing_test | Approach: WebSocket-Parallel
+  Turns: 15 | Tool calls: 16
+  Total time: 78121ms
+  First turn TTFT: 1386ms
+  Avg TTFT: 687ms
+  Bytes sent: 38,167
+  Bytes received: 751,379
+  Bytes total: 789,546
+
+    Turn 0: TTFT=1386ms, time=1461ms, sent=2,210B, recv=10,507B, tools=2, tokens=2
+    Turn 1: TTFT=500ms, time=661ms, sent=5,616B, recv=10,703B, tools=1, tokens=11
+    Turn 2: TTFT=647ms, time=8873ms, sent=3,613B, recv=76,895B, tools=1, tokens=329
+    Turn 3: TTFT=677ms, time=960ms, sent=1,749B, recv=11,154B, tools=1, tokens=13
+    Turn 4: TTFT=505ms, time=13496ms, sent=2,151B, recv=128,203B, tools=1, tokens=541
+    Turn 5: TTFT=872ms, time=1121ms, sent=1,749B, recv=11,154B, tools=1, tokens=13
+    Turn 6: TTFT=544ms, time=3952ms, sent=2,151B, recv=42,703B, tools=1, tokens=140
+    Turn 7: TTFT=1127ms, time=5314ms, sent=3,613B, recv=53,928B, tools=1, tokens=198
+    Turn 8: TTFT=550ms, time=745ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 9: TTFT=581ms, time=12678ms, sent=2,151B, recv=122,058B, tools=1, tokens=517
+    Turn 10: TTFT=843ms, time=1135ms, sent=1,749B, recv=11,154B, tools=1, tokens=13
+    Turn 11: TTFT=425ms, time=3192ms, sent=2,151B, recv=42,562B, tools=1, tokens=140
+    Turn 12: TTFT=623ms, time=7232ms, sent=3,617B, recv=75,170B, tools=1, tokens=296
+    Turn 13: TTFT=611ms, time=831ms, sent=1,748B, recv=11,154B, tools=1, tokens=13
+    Turn 14: TTFT=418ms, time=15874ms, sent=2,151B, recv=132,880B, tools=1, tokens=566
+
+  Task: add_search_feature | Approach: WebSocket-Parallel
+  Turns: 15 | Tool calls: 17
+  Total time: 112150ms
+  First turn TTFT: 566ms
+  Avg TTFT: 1039ms
+  Bytes sent: 35,072
+  Bytes received: 1,087,993
+  Bytes total: 1,123,065
+
+    Turn 0: TTFT=566ms, time=3849ms, sent=2,107B, recv=42,430B, tools=1, tokens=137
+    Turn 1: TTFT=1342ms, time=1418ms, sent=2,159B, recv=10,152B, tools=2, tokens=2
+    Turn 2: TTFT=442ms, time=14348ms, sent=5,616B, recv=200,476B, tools=1, tokens=807
+    Turn 3: TTFT=464ms, time=15645ms, sent=2,117B, recv=122,579B, tools=2, tokens=460
+    Turn 4: TTFT=1015ms, time=11254ms, sent=2,252B, recv=148,889B, tools=1, tokens=617
+    Turn 5: TTFT=587ms, time=688ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 6: TTFT=864ms, time=13857ms, sent=2,117B, recv=118,410B, tools=1, tokens=494
+    Turn 7: TTFT=1053ms, time=1173ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 8: TTFT=438ms, time=13580ms, sent=2,117B, recv=121,438B, tools=1, tokens=508
+    Turn 9: TTFT=726ms, time=818ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 10: TTFT=5348ms, time=15826ms, sent=2,117B, recv=100,586B, tools=1, tokens=418
+    Turn 11: TTFT=612ms, time=694ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+    Turn 12: TTFT=810ms, time=6908ms, sent=2,117B, recv=63,459B, tools=1, tokens=227
+    Turn 13: TTFT=530ms, time=10714ms, sent=3,613B, recv=111,209B, tools=1, tokens=459
+    Turn 14: TTFT=796ms, time=827ms, sent=1,748B, recv=9,673B, tools=1, tokens=6
+
+  Task: refactor_api_layer | Approach: WebSocket-Parallel
+  Turns: 11 | Tool calls: 10
+  Total time: 22288ms
+  First turn TTFT: 637ms
+  Avg TTFT: 691ms
+  Bytes sent: 28,050
+  Bytes received: 257,476
+  Bytes total: 285,526
+
+    Turn 0: TTFT=637ms, time=726ms, sent=2,097B, recv=10,527B, tools=1, tokens=8
+    Turn 1: TTFT=946ms, time=1198ms, sent=2,159B, recv=10,295B, tools=1, tokens=9
+    Turn 2: TTFT=635ms, time=762ms, sent=2,159B, recv=10,504B, tools=1, tokens=10
+    Turn 3: TTFT=553ms, time=708ms, sent=2,159B, recv=10,504B, tools=1, tokens=10
+    Turn 4: TTFT=672ms, time=875ms, sent=2,159B, recv=10,504B, tools=1, tokens=10
+    Turn 5: TTFT=562ms, time=691ms, sent=2,159B, recv=10,512B, tools=1, tokens=10
+    Turn 6: TTFT=1246ms, time=1359ms, sent=2,159B, recv=10,509B, tools=1, tokens=10
+    Turn 7: TTFT=612ms, time=951ms, sent=2,159B, recv=11,127B, tools=1, tokens=13
+    Turn 8: TTFT=602ms, time=751ms, sent=3,617B, recv=11,130B, tools=1, tokens=13
+    Turn 9: TTFT=646ms, time=796ms, sent=3,611B, recv=11,324B, tools=1, tokens=14
+    Turn 10: TTFT=489ms, time=12987ms, sent=3,612B, recv=150,540B, tools=0, tokens=600
+
+  Parallel wall-clock time: 112151ms
+
+====================================================================================================
+SUMMARY COMPARISON
+====================================================================================================
+
+Task                      Approach              Turns  Tools  TTFT(1st)  TTFT(avg)   Total ms       Sent       Recv    Total B
+-------------------------------------------------------------------------------------------------------------------------------
+fix_failing_test          HTTP                     15     17      1642ms       877ms     53405ms    256,594    727,044    983,638
+fix_failing_test          HTTP                     15     15      1502ms      1987ms     89371ms    243,054    645,179    888,233
+fix_failing_test          HTTP                     15     17      1829ms      1730ms     66471ms    296,238    696,928    993,166
+fix_failing_test          WebSocket                15     17      1330ms      2250ms    123767ms     36,838    856,546    893,384
+fix_failing_test          WebSocket                 4      4      3425ms      1324ms     27346ms     11,726    221,297    233,023
+fix_failing_test          WebSocket                15     17      2028ms      1039ms     64301ms     43,751    678,899    722,650
+fix_failing_test          WebSocket-Parallel       15     16      7632ms      1660ms     73832ms     37,995    686,081    724,076
+fix_failing_test          WebSocket-Parallel       15     16      2938ms      1193ms     67931ms     39,553    632,467    672,020
+fix_failing_test          WebSocket-Parallel       15     16      1386ms       687ms     78121ms     38,167    751,379    789,546
+
+add_search_feature        HTTP                      4      4       967ms       852ms     19232ms     27,754    261,382    289,136
+add_search_feature        HTTP                      4      4      1416ms      1145ms     36816ms     27,588    379,619    407,207
+add_search_feature        HTTP                     15     16       944ms       978ms     89120ms    308,596  1,012,254  1,320,850
+add_search_feature        WebSocket                 5      5      1705ms      1087ms     32506ms     13,335    337,801    351,136
+add_search_feature        WebSocket                 5      6       888ms      5195ms     41900ms     13,598    236,226    249,824
+add_search_feature        WebSocket                 4      6      1547ms      5006ms     37556ms     12,269    289,499    301,768
+add_search_feature        WebSocket-Parallel        8      8      1943ms       974ms     35518ms     20,816    403,327    424,143
+add_search_feature        WebSocket-Parallel        5      4       631ms       565ms     48430ms     13,200    364,388    377,588
+add_search_feature        WebSocket-Parallel       15     17       566ms      1039ms    112150ms     35,072  1,087,993  1,123,065
+
+refactor_api_layer        HTTP                     10     10       726ms      1040ms     35364ms     69,230    325,781    395,011
+refactor_api_layer        HTTP                     10     10       735ms      1259ms     39172ms     62,717    406,775    469,492
+refactor_api_layer        HTTP                     11     15       826ms      3382ms     53344ms     81,248    312,766    394,014
+refactor_api_layer        WebSocket                13     15       548ms      2190ms     54512ms     34,503    312,451    346,954
+refactor_api_layer        WebSocket                 8      9       601ms      1011ms     23148ms     22,479    257,972    280,451
+refactor_api_layer        WebSocket                 1      0       510ms       510ms      4452ms      2,097     49,553     51,650
+refactor_api_layer        WebSocket-Parallel        1      0       626ms       626ms      1774ms      2,097     19,103     21,200
+refactor_api_layer        WebSocket-Parallel       11     11      1317ms      2612ms     43615ms     26,190    267,193    293,383
+refactor_api_layer        WebSocket-Parallel       11     10       637ms       691ms     22288ms     28,050    257,476    285,526
+
+
+====================================================================================================
+AGGREGATE (across all tasks)
+====================================================================================================
+
+Approach              Total Turns  Total Tools   Avg TTFT   Total Time   Total Sent   Total Recv  Total Bytes
+----------------------------------------------------------------------------------------------------------------
+HTTP                           99          108      1472ms      482295ms    1,373,019    4,767,728    6,140,747
+WebSocket                      70           79      2179ms      409487ms      190,596    3,240,244    3,430,840
+WebSocket-Parallel             96           98      1116ms      483658ms      241,140    4,469,407    4,710,547
+
+--- Relative performance (vs HTTP) ---
+  WebSocket:
+    Total time:    15.1% faster
+    Total bytes:   44.1% less
+    Bytes sent:    86.1% less
+    Avg TTFT:      48.0% higher
+  WebSocket-Parallel:
+    Total time:     0.3% slower
+    Total bytes:   23.3% less
+    Bytes sent:    82.4% less
+    Avg TTFT:      24.2% lower
+
+Results saved to: agentic-benchmark/results-gpt4o-mini-baseline.json
