@@ -2,8 +2,6 @@
 
 Benchmarks comparing transport protocols for LLM API interactions, with a focus on agentic coding workflows where multi-turn tool-calling conversations amplify protocol overhead.
 
-**Article**: [Why WebSocket Makes Your AI Coding Agent Faster](Why%20WebSocket%20Makes%20Your%20AI%20Coding%20Agent%20Faster.md)
-
 ## Agentic Benchmark (`agentic-benchmark/`)
 
 Compares HTTP vs WebSocket for multi-turn agentic coding workflows using OpenAI's Responses API. The key difference: HTTP must resend the full conversation context each turn (stateless), while WebSocket uses `previous_response_id` with server-side in-memory state (stateful continuation).
